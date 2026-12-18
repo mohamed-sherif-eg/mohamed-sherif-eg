@@ -6,13 +6,15 @@ I'm interested in where AI and automation actually earn their place in an archit
 
 ## Work
 
-**Oslo Opera House — volumetric analysis**
-Coursework, architecture theories, 2026
+### Oslo Opera House — volumetric analysis
+
+*Coursework, architecture theories, 2026*
 
 A group study of Snøhetta's Opera House for a 10–15 minute presentation. I led the analysis: reading the building through its section, following how the sloping roof becomes a plaza you walk up and over, and tracing the course's organising principles in the plan. Delivered as a slide deck with a short film of the roof.
 
-**An AI "office" web app**
-In progress, 2026
+### An AI "office" web app
+
+*In progress, 2026*
 
 A small web app that takes one task and splits it across a team of AI agents — a manager, workers, a reviewer — then hands back a single finished deliverable. Runs on Cloudflare Workers and free model APIs. Not public yet.
 
